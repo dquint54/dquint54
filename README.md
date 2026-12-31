@@ -4,7 +4,7 @@ Co-founder of **Sleepless AI** — an AI-powered ad management platform for loca
 
 ## What I'm Building
 
-**Sleepless AI** helps local businesses create and manage ads using AI. Two sides to the business:
+**Splixel** helps local businesses create and manage ads using AI. Two sides to the business:
 
 1. **SaaS Platform** — AI-driven campaign builder with ad copy generation, creative tools, audience targeting, analytics, and billing
 2. **AI Video Pipeline** — automated short-form video generation for ad revenue and affiliate marketing
