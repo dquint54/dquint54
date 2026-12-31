@@ -1,6 +1,6 @@
 # Hey, I'm David
 
-Co-founder of **Sleepless AI** — an AI-powered ad management platform for local businesses.
+Co-founder of **Splixel** — an AI-powered ad management platform for local businesses.
 
 ## What I'm Building
 
